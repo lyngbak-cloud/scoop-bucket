@@ -1,0 +1,22 @@
+{
+    "version": "0.3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.3.0/lyngbak_0.3.0_windows_amd64.zip",
+            "bin": [
+                "lyngbak.exe"
+            ],
+            "hash": "aa3141773a01c9769bcc560b6858ba69fb4b375b38777703ebf446a8433d171b"
+        },
+        "arm64": {
+            "url": "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.3.0/lyngbak_0.3.0_windows_arm64.zip",
+            "bin": [
+                "lyngbak.exe"
+            ],
+            "hash": "abe25f9e6d6ca555b14adbe79ffc13f56fbf1411ebbfe5d670c13ea2308ad9c3"
+        }
+    },
+    "homepage": "https://lyngbak.com",
+    "license": "MIT",
+    "description": "Command-line client for the Lyngbak platform"
+}
