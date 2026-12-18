@@ -1,19 +1,19 @@
 {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.4.0/lyngbak_0.4.0_windows_amd64.zip",
+            "url": "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.5.0/lyngbak_0.5.0_windows_amd64.zip",
             "bin": [
                 "lyngbak.exe"
             ],
-            "hash": "26202388a25800a697be53a719c6037248f162d92bc283413e26ba6f3770c4ff"
+            "hash": "605b639f464c256ba5a52d08d380771d20d75ac3f8a035b86adf577e4d7c0177"
         },
         "arm64": {
-            "url": "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.4.0/lyngbak_0.4.0_windows_arm64.zip",
+            "url": "https://github.com/lyngbak-cloud/lyngbak-cli/releases/download/v0.5.0/lyngbak_0.5.0_windows_arm64.zip",
             "bin": [
                 "lyngbak.exe"
             ],
-            "hash": "53bcef6b895c6967fddfd8499a82b89b9136d85ee8b0641309a45c5e5d32533c"
+            "hash": "37a4088bc90eeb96faafa5eb8881a04b48c4692c7b92b0755409d71d7509651e"
         }
     },
     "homepage": "https://lyngbak.com",
